@@ -1,15 +1,8 @@
-
 <!doctype html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <!-- Estilos CSS -->
-    <link rel="stylesheet" href="./style.css" />
-
-    <!-- Icono de la página -->
-    <link rel="icon" type="image/svg+xml" href="./vite.svg" />
 
     <meta
       name="description"
@@ -18,13 +11,19 @@
 
     <title>SEGURIDAD DIGITAL</title>
 
-    <meta property="og:image" content="https://bolt.new/static/og_default.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://bolt.new/static/og_default.png" />
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="./style.css?v=2" />
+
+    <!-- Icono de seguridad -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2300c2ff' d='M12 1 2 5v6c0 6 4 10 10 12 6-2 10-6 10-12V5z'/%3E%3Cpath fill='none' stroke='white' stroke-width='2' d='m7 12 3 3 7-7'/%3E%3C/svg%3E"
+    />
   </head>
 
   <body>
     <div id="app">
+
       <!-- Fondo animado -->
       <div class="bg-grid" aria-hidden="true"></div>
       <div class="bg-glow bg-glow--blue" aria-hidden="true"></div>
@@ -33,6 +32,7 @@
       <!-- Header / Navegación -->
       <header class="header" id="header">
         <nav class="nav">
+
           <a href="#inicio" class="nav__brand" aria-label="Inicio">
             <span class="nav__logo" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -40,11 +40,21 @@
                 <path d="M9 12l2 2 4-4"/>
               </svg>
             </span>
-            <span class="nav__brand-text">SEGURIDAD<strong>DIGITAL</strong></span>
+
+            <span class="nav__brand-text">
+              SEGURIDAD<strong>DIGITAL</strong>
+            </span>
           </a>
 
-          <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
-            <span></span><span></span><span></span>
+          <button
+            class="nav__toggle"
+            id="navToggle"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
           </button>
 
           <ul class="nav__menu" id="navMenu">
@@ -56,13 +66,17 @@
             <li><a href="#enlaces" class="nav__link">Enlaces</a></li>
             <li><a href="#quiz" class="nav__link">Quiz</a></li>
           </ul>
+
         </nav>
       </header>
 
       <main>
+
         <!-- Hero -->
         <section class="hero" id="inicio">
+
           <div class="hero__content">
+
             <span class="hero__badge">
               <span class="pulse-dot" aria-hidden="true"></span>
               Navega seguro. Protege tu identidad.
@@ -79,13 +93,21 @@
             </p>
 
             <div class="hero__actions">
-              <a href="#que-es" class="btn btn--primary">Comenzar a aprender</a>
-              <a href="#quiz" class="btn btn--ghost">Pon a prueba lo aprendido</a>
+              <a href="#que-es" class="btn btn--primary">
+                Comenzar a aprender
+              </a>
+
+              <a href="#quiz" class="btn btn--ghost">
+                Pon a prueba lo aprendido
+              </a>
             </div>
+
           </div>
 
           <div class="hero__visual" aria-hidden="true">
+
             <div class="orbit">
+
               <div class="orbit__core">
                 <svg viewBox="0 0 24 24" width="64" height="64" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M12 2l8 4v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V6l8-4z"/>
@@ -100,15 +122,23 @@
               <div class="orbit__chip orbit__chip--1">🔒</div>
               <div class="orbit__chip orbit__chip--2">🛡️</div>
               <div class="orbit__chip orbit__chip--3">🔑</div>
+
             </div>
+
           </div>
+
         </section>
 
         <!-- ¿Qué es? -->
         <section class="section" id="que-es">
+
           <div class="section__head">
             <span class="section__eyebrow">01 — Concepto</span>
-            <h2 class="section__title">¿Qué es la seguridad digital?</h2>
+
+            <h2 class="section__title">
+              ¿Qué es la seguridad digital?
+            </h2>
+
             <p class="section__lead">
               Es el conjunto de prácticas y herramientas que protegen tu
               información, tu identidad y tus dispositivos cuando usas internet.
@@ -116,92 +146,141 @@
           </div>
 
           <div class="cards">
+
             <article class="card card--glow">
               <div class="card__icon" style="--c:#C084FC">🛡️</div>
               <h3>Protege tu información</h3>
-              <p>Mantén tus datos personales, fotos y contraseñas a salvo de personas no autorizadas.</p>
+              <p>
+                Mantén tus datos personales, fotos y contraseñas a salvo
+                de personas no autorizadas.
+              </p>
             </article>
 
             <article class="card card--glow">
               <div class="card__icon" style="--c:#F472B6">👤</div>
               <h3>Cuida tu identidad</h3>
-              <p>Evita que alguien se haga pasar por ti en redes sociales, correos o plataformas bancarias.</p>
+              <p>
+                Evita que alguien se haga pasar por ti en redes sociales,
+                correos o plataformas bancarias.
+              </p>
             </article>
 
             <article class="card card--glow">
               <div class="card__icon" style="--c:#E9D5FF">⚖️</div>
               <h3>Derecho y responsabilidad</h3>
-              <p>Tienes derecho a la privacidad y la responsabilidad de usar la tecnología de forma ética.</p>
+              <p>
+                Tienes derecho a la privacidad y la responsabilidad de
+                usar la tecnología de forma ética.
+              </p>
             </article>
 
             <article class="card card--glow">
               <div class="card__icon" style="--c:#FCE7F3">🌐</div>
               <h3>En todas partes</h3>
-              <p>Aplica en redes sociales, correos, banca en línea, juegos y cualquier sitio que visites.</p>
+              <p>
+                Aplica en redes sociales, correos, banca en línea,
+                juegos y cualquier sitio que visites.
+              </p>
             </article>
+
           </div>
 
           <div class="why-box">
             <h3>¿Por qué es importante?</h3>
+
             <p>
-              Cada día compartimos información en línea sin darnos cuenta. Un
-              descuido puede exponer tu ubicación, tus contactos o tu dinero.
-              La seguridad digital te da el control sobre qué compartes, con
-              quién y cómo, para disfrutar de internet sin riesgos.
+              Cada día compartimos información en línea sin darnos cuenta.
+              Un descuido puede exponer tu ubicación, tus contactos o tu dinero.
+              La seguridad digital te da el control sobre qué compartes,
+              con quién y cómo, para disfrutar de internet sin riesgos.
             </p>
           </div>
+
         </section>
 
         <!-- Peligros -->
         <section class="section section--alt" id="peligros">
+
           <div class="section__head">
             <span class="section__eyebrow">02 — Amenazas</span>
-            <h2 class="section__title">Principales peligros de internet</h2>
-            <p class="section__lead">Conocer las amenazas es el primer paso para evitarlas.</p>
+
+            <h2 class="section__title">
+              Principales peligros de internet
+            </h2>
+
+            <p class="section__lead">
+              Conocer las amenazas es el primer paso para evitarlas.
+            </p>
           </div>
 
           <div class="cards">
+
             <article class="card card--danger">
               <div class="card__icon" style="--c:#FB7185">🎣</div>
               <h3>Phishing</h3>
-              <p>Mensajes o correos que se hacen pasar por empresas reales para robar tus contraseñas o datos bancarios.</p>
+              <p>
+                Mensajes o correos que se hacen pasar por empresas reales
+                para robar tus contraseñas o datos bancarios.
+              </p>
               <span class="card__tag">Suplantación de identidad</span>
             </article>
 
             <article class="card card--danger">
               <div class="card__icon" style="--c:#FBBF24">🦠</div>
               <h3>Virus y malware</h3>
-              <p>Programas maliciosos que dañan tu dispositivo, roban información o lo usan sin permiso.</p>
+              <p>
+                Programas maliciosos que dañan tu dispositivo,
+                roban información o lo usan sin permiso.
+              </p>
               <span class="card__tag">Software malicioso</span>
             </article>
 
             <article class="card card--danger">
               <div class="card__icon" style="--c:#C084FC">🎭</div>
               <h3>Robo de identidad</h3>
-              <p>Alguien usa tus datos para abrir cuentas, comprar o cometer delitos haciéndose pasar por ti.</p>
+              <p>
+                Alguien usa tus datos para abrir cuentas, comprar
+                o cometer delitos haciéndose pasar por ti.
+              </p>
               <span class="card__tag">Fraude</span>
             </article>
 
             <article class="card card--danger">
               <div class="card__icon" style="--c:#F472B6">💬</div>
               <h3>Ciberacoso</h3>
-              <p>Insultos, amenazas o humillaciones por internet. Si te ocurre, guarda pruebas y pide ayuda a un adulto de confianza.</p>
+              <p>
+                Insultos, amenazas o humillaciones por internet.
+                Si te ocurre, guarda pruebas y pide ayuda a un adulto
+                de confianza.
+              </p>
               <span class="card__tag">No estás solo</span>
             </article>
+
           </div>
+
         </section>
 
         <!-- Contraseñas -->
         <section class="section" id="contrasenas">
+
           <div class="section__head">
             <span class="section__eyebrow">03 — Contraseñas</span>
-            <h2 class="section__title">Crea contraseñas seguras</h2>
-            <p class="section__lead">Tu contraseña es la llave de tu vida digital. Hazla fuerte.</p>
+
+            <h2 class="section__title">
+              Crea contraseñas seguras
+            </h2>
+
+            <p class="section__lead">
+              Tu contraseña es la llave de tu vida digital. Hazla fuerte.
+            </p>
           </div>
 
           <div class="two-col">
+
             <div class="tips-list">
+
               <h3>Buenas prácticas</h3>
+
               <ul class="do-list">
                 <li><span class="badge badge--ok">✓</span> Usa al menos 12 caracteres.</li>
                 <li><span class="badge badge--ok">✓</span> Combina mayúsculas, minúsculas, números y símbolos.</li>
@@ -211,26 +290,41 @@
               </ul>
 
               <h3 class="mt">Errores comunes</h3>
+
               <ul class="do-list">
                 <li><span class="badge badge--no">✕</span> "123456", "password" o tu nombre.</li>
                 <li><span class="badge badge--no">✕</span> Tu fecha de nacimiento o la de tu mascota.</li>
                 <li><span class="badge badge--no">✕</span> Compartirla con amigos o por mensaje.</li>
                 <li><span class="badge badge--no">✕</span> Usar la misma en todos los sitios.</li>
               </ul>
+
             </div>
 
             <div class="checker">
+
               <h3>Comprobador de contraseñas</h3>
-              <p class="checker__hint">Escribe una contraseña para ver qué tan segura es. No se guarda en ningún lugar.</p>
+
+              <p class="checker__hint">
+                Escribe una contraseña para ver qué tan segura es.
+                No se guarda en ningún lugar.
+              </p>
 
               <div class="checker__input-wrap">
-                <input type="text" id="pwInput" class="checker__input" placeholder="Escribe tu contraseña..." autocomplete="off" spellcheck="false" />
+                <input
+                  type="password"
+                  id="pwInput"
+                  class="checker__input"
+                  placeholder="Escribe tu contraseña..."
+                  autocomplete="off"
+                  spellcheck="false"
+                />
               </div>
 
               <div class="meter">
                 <div class="meter__bar">
                   <div class="meter__fill" id="pwMeter"></div>
                 </div>
+
                 <span class="meter__label" id="pwLabel">—</span>
               </div>
 
@@ -242,58 +336,96 @@
                 <li data-check="sym">Un símbolo</li>
               </ul>
 
-              <button class="btn btn--ghost btn--sm" id="pwGen">Generar contraseña segura</button>
+              <button class="btn btn--ghost btn--sm" id="pwGen">
+                Generar contraseña segura
+              </button>
+
               <div class="checker__gen" id="pwGenOut"></div>
+
             </div>
+
           </div>
+
         </section>
 
         <!-- Privacidad -->
         <section class="section section--alt" id="privacidad">
+
           <div class="section__head">
             <span class="section__eyebrow">04 — Privacidad</span>
-            <h2 class="section__title">Protege tus datos personales</h2>
-            <p class="section__lead">Lo que publicas hoy puede verse mañana. Piénsalo dos veces.</p>
+
+            <h2 class="section__title">
+              Protege tus datos personales
+            </h2>
+
+            <p class="section__lead">
+              Lo que publicas hoy puede verse mañana. Piénsalo dos veces.
+            </p>
           </div>
 
           <div class="cards">
+
             <article class="card card--glow">
               <div class="card__icon" style="--c:#C084FC">⚙️</div>
               <h3>Configura tu privacidad</h3>
-              <p>Revisa quién puede ver tus publicaciones, tu lista de amigos y tu información de contacto en cada red social.</p>
+              <p>
+                Revisa quién puede ver tus publicaciones, tu lista de amigos
+                y tu información de contacto en cada red social.
+              </p>
             </article>
 
             <article class="card card--glow">
               <div class="card__icon" style="--c:#F472B6">📍</div>
               <h3>Cuidado con la ubicación</h3>
-              <p>No publiques dónde estás en tiempo real. Desactiva la geolocalización en fotos y publicaciones.</p>
+              <p>
+                No publiques dónde estás en tiempo real.
+                Desactiva la geolocalización en fotos y publicaciones.
+              </p>
             </article>
 
             <article class="card card--glow">
               <div class="card__icon" style="--c:#E9D5FF">📸</div>
               <h3>Piensa antes de subir</h3>
-              <p>Una foto o comentario puede ser capturado y compartido por otros. No subas nada que no quieras que todos vean.</p>
+              <p>
+                Una foto o comentario puede ser capturado y compartido
+                por otros. No subas nada que no quieras que todos vean.
+              </p>
             </article>
 
             <article class="card card--glow">
               <div class="card__icon" style="--c:#FCE7F3">🤝</div>
               <h3>Desconfía de desconocidos</h3>
-              <p>No aceptes solicitudes de amistad de personas que no conoces ni compartas datos con ellas.</p>
+              <p>
+                No aceptes solicitudes de amistad de personas que no
+                conoces ni compartas datos con ellas.
+              </p>
             </article>
+
           </div>
+
         </section>
 
         <!-- Enlaces sospechosos -->
         <section class="section" id="enlaces">
+
           <div class="section__head">
             <span class="section__eyebrow">05 — Detección</span>
-            <h2 class="section__title">Identifica enlaces y mensajes sospechosos</h2>
-            <p class="section__lead">Aprende a reconocer las señales de una trampa antes de hacer clic.</p>
+
+            <h2 class="section__title">
+              Identifica enlaces y mensajes sospechosos
+            </h2>
+
+            <p class="section__lead">
+              Aprende a reconocer las señales de una trampa antes de hacer clic.
+            </p>
           </div>
 
           <div class="two-col">
+
             <div class="signs-list">
+
               <h3>Señales de alerta</h3>
+
               <ul class="do-list">
                 <li><span class="badge badge--warn">!</span> Urgencia: "Tu cuenta se cerrará en 24 horas".</li>
                 <li><span class="badge badge--warn">!</span> Enlaces extraños o acortados (bit.ly, tinyurl).</li>
@@ -302,11 +434,16 @@
                 <li><span class="badge badge--warn">!</span> El remitente no coincide con la empresa.</li>
                 <li><span class="badge badge--warn">!</span> Ofertas demasiado buenas para ser ciertas.</li>
               </ul>
+
             </div>
 
             <div class="game">
+
               <h3>¿Es seguro o es trampa?</h3>
-              <p class="game__hint">Mira cada mensaje y decide: ¿Confías o es phishing?</p>
+
+              <p class="game__hint">
+                Mira cada mensaje y decide: ¿Confías o es phishing?
+              </p>
 
               <div class="game__card" id="gameCard">
                 <div class="game__sender" id="gameSender"></div>
@@ -314,29 +451,48 @@
               </div>
 
               <div class="game__actions">
-                <button class="btn btn--danger btn--sm" id="gamePhish">🚩 Es phishing</button>
-                <button class="btn btn--ok btn--sm" id="gameSafe">✅ Es seguro</button>
+                <button class="btn btn--danger btn--sm" id="gamePhish">
+                  🚩 Es phishing
+                </button>
+
+                <button class="btn btn--ok btn--sm" id="gameSafe">
+                  ✅ Es seguro
+                </button>
               </div>
 
               <div class="game__feedback" id="gameFeedback"></div>
+
               <div class="game__score">
-                Aciertos: <strong id="gameScore">0</strong> / <span id="gameTotal">0</span>
+                Aciertos: <strong id="gameScore">0</strong> /
+                <span id="gameTotal">0</span>
               </div>
+
             </div>
+
           </div>
+
         </section>
 
         <!-- Quiz -->
         <section class="section" id="quiz">
+
           <div class="section__head">
             <span class="section__eyebrow">06 — Reto</span>
-            <h2 class="section__title">Quiz: ¿Qué tan seguro eres?</h2>
-            <p class="section__lead">Pon a prueba tus conocimientos con 6 preguntas.</p>
+
+            <h2 class="section__title">
+              Quiz: ¿Qué tan seguro eres?
+            </h2>
+
+            <p class="section__lead">
+              Pon a prueba tus conocimientos con 6 preguntas.
+            </p>
           </div>
 
           <div class="quiz" id="quizBox">
+
             <div class="quiz__progress">
               <span id="quizCount">Pregunta 1 de 6</span>
+
               <div class="quiz__bar">
                 <div id="quizBarFill"></div>
               </div>
@@ -347,22 +503,32 @@
             <div class="quiz__feedback" id="quizFb"></div>
 
             <div class="quiz__actions">
-              <button class="btn btn--ghost" id="quizNext" disabled>Siguiente →</button>
+              <button class="btn btn--ghost" id="quizNext" disabled>
+                Siguiente →
+              </button>
             </div>
+
           </div>
 
           <div class="quiz__result" id="quizResult" hidden>
             <h3 id="quizResultTitle"></h3>
             <p id="quizResultText"></p>
             <div class="quiz__score-ring" id="quizRing"></div>
-            <button class="btn btn--primary" id="quizRestart">Intentar de nuevo</button>
+
+            <button class="btn btn--primary" id="quizRestart">
+              Intentar de nuevo
+            </button>
           </div>
+
         </section>
+
       </main>
 
       <!-- Footer -->
       <footer class="footer">
+
         <div class="footer__inner">
+
           <div class="footer__brand">
             <span class="nav__logo" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -370,6 +536,7 @@
                 <path d="M9 12l2 2 4-4"/>
               </svg>
             </span>
+
             <span>SEGURIDAD DIGITAL</span>
           </div>
 
@@ -381,11 +548,16 @@
           <p class="footer__copy">
             © <span id="year"></span> Seguridad Digital · Hecho con fines educativos
           </p>
+
         </div>
+
       </footer>
+
     </div>
 
     <!-- JavaScript -->
     <script type="module" src="./main.js"></script>
+
   </body>
 </html>
+
